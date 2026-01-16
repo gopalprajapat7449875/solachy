@@ -1,0 +1,97 @@
+@media screen and (min-width: 320px) and (max-width:720px) {
+    .menu {
+        display: none !important;
+    }
+
+    header {
+        padding: 10px 0px !important;
+        top: 0px !important;
+    }
+
+    .logo {
+        width: 70%;
+
+    }
+
+    .logo img {
+        width: 40%;
+
+        padding-left: 20px !important;
+    }
+
+    #btn {
+        display: none;
+    }
+
+    .menubtn {
+        display: block;
+    }
+
+    .sectiontwo {
+        padding: 0px !important;
+    }
+
+    .aboutsec {
+
+        flex-direction: column;
+    }
+
+    .peragraph {
+
+        text-align: center;
+        padding-top: 0px !important;
+    }
+
+    .peragraph h2 {
+
+        padding: 0px !important;
+    }
+
+    .inqury {
+        width: 100%;
+        height: 82vh;
+        background: url(/images/wall-fan-Promotional-Offer-Banner-Desktop-version-without-text.webp) no-repeat right;
+
+        padding: 0px 10px !important;
+
+        margin: 30px 0px;
+
+    }
+
+    .inqury h4,
+    .inqury h3,
+    .inqury p {
+        color: rgb(18, 48, 98);
+    }
+
+    .testcardmonial {
+
+        flex-direction: column;
+        margin: 10px;
+        justify-content: center;
+    }
+.testcardmonial div {
+min-width: 320px;
+}
+    .blogingcard {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+
+    .form input {
+        width: 300px;
+    }
+
+    .bcard {
+        margin: 5px 20px;
+        justify-content: center;
+    }
+    .endicon{
+        display: none;
+    }
+
+}
